@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#062e28" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>碰个骰 · 随身骰盅</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="game.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <svg style="display: none">
+      <defs>
+        <symbol id="speaker" viewBox="0 0 24 24">
+          <path d="M11 4 5 9H2v6h3l6 5zM15 9q3 3 0 6M18 5q7 7 0 14" />
+        </symbol>
+        <symbol id="mute" viewBox="0 0 24 24">
+          <path d="M11 4 5 9H2v6h3l6 5zM16 10l5 5m0-5-5 5" />
+        </symbol>
+        <symbol id="gear" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="3" />
+          <path
+            d="m10 2 4 0 1 3 2 1 3-.4 2 3.5-2 2v2l2 2-2 3.5-3-.5-2 1-1 3h-4l-1-3-2-1-3 .5-2-3.5 2-2v-2l-2-2 2-3.5 3 .4 2-1z"
+          />
+        </symbol>
+        <symbol id="eye" viewBox="0 0 24 24">
+          <path d="M2 12Q12 -4 22 12 12 28 2 12Z" />
+          <circle cx="12" cy="12" r="3" />
+        </symbol>
+        <symbol id="roll" viewBox="0 0 24 24">
+          <path
+            d="M3 10a9 9 0 0 1 16-4l2 3m0-6v6h-6M21 14a9 9 0 0 1-16 4l-2-3m0 6v-6h6"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <main>
+      <header>
+        <img src="icon.png" alt="" />碰个骰
+        <button id="audio" aria-label="音效">
+          <svg><use href="#speaker" /></svg>
+        </button>
+        <button id="settings" aria-label="设置">
+          <svg><use href="#gear" /></svg>
+        </button>
+      </header>
+      <section>
+        <div id="round">大 话 骰</div>
+        <h1 id="title" aria-live="polite">摇一摇，开局</h1>
+      </section>
+      <div class="stage">
+        <div class="tray">
+          <div id="dice" hidden></div>
+          <img id="cup" src="cup.svg" alt="骰盅" draggable="false" />
+        </div>
+      </div>
+      <p id="tip">每人五颗骰子，面对面叫点</p>
+      <footer>
+        <button id="peek" disabled>
+          <svg><use href="#eye" /></svg>按住看骰
+        </button>
+        <button id="action">
+          <svg><use href="#roll" /></svg><span>摇骰子</span>
+        </button>
+      </footer>
+    </main>
+    <dialog id="panel">
+      <h2>骰盅设置</h2>
+      <label>摇动手机掷骰<input id="motion" type="checkbox" /></label>
+      <small id="note">仅开局和亮骰后生效，防止误摇。</small>
+      <p>
+        点「摇骰子」后，按住「按住看骰」偷看点数，松手即遮住。大家轮流叫点，有人喊开时点「开盅」。
+      </p>
+      <a id="download" href="dice-cup.apk" download>下载安卓版 APK ↓</a>
+      <button id="done">完成</button>
+    </dialog>
+    <dialog id="confirm">
+      <h2>现在开盅？</h2>
+      <p>五颗骰子将亮给所有人看。</p>
+      <div>
+        <button id="cancel">再等等</button><button id="show">确认开盅</button>
+      </div>
+    </dialog>
+  </body>
+</html>

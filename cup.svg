@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340">
+<defs>
+<linearGradient id="leather">
+<stop stop-color="#390807"/><stop offset=".08" stop-color="#8b1d14"/><stop offset=".22" stop-color="#d7462c"/><stop offset=".45" stop-color="#bc2d1c"/><stop offset=".78" stop-color="#841310"/><stop offset=".95" stop-color="#510908"/><stop offset="1" stop-color="#300605"/>
+</linearGradient>
+<linearGradient id="gold">
+<stop stop-color="#67340e"/><stop offset=".19" stop-color="#ffdf94"/><stop offset=".36" stop-color="#ca8538"/><stop offset=".64" stop-color="#f9c26d"/><stop offset=".9" stop-color="#94521c"/><stop offset="1" stop-color="#492004"/>
+</linearGradient>
+<radialGradient id="top"><stop stop-color="#bc3923"/><stop offset="1" stop-color="#70100b"/></radialGradient>
+<filter id="grain"><feTurbulence baseFrequency=".61" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="body" d="M58 42Q150 9 242 42L278 272C282 345 18 345 22 272Z"/>
+<clipPath id="cut"><use href="#body"/></clipPath>
+</defs>
+<use href="#body" fill="url(#leather)" stroke="#480909" stroke-width="3"/>
+<g clip-path="url(#cut)">
+<path d="M0 0H300V340H0z" filter="url(#grain)" opacity=".17"/>
+<g fill="none">
+<path d="M49 64C57 111 243 111 251 64M22 244C25 312 275 312 278 244" stroke="#510909" stroke-width="17"/>
+<path d="M49 64C57 111 243 111 251 64M22 244C25 312 275 312 278 244" stroke="url(#gold)" stroke-width="11"/>
+<path d="M49 81C57 128 243 128 251 81M22 225C25 293 275 293 278 225" stroke="#ffb76c" stroke-width="2" stroke-dasharray="5 4" opacity=".72"/>
+</g></g>
+<ellipse cx="150" cy="43" rx="93" ry="33" fill="url(#leather)" stroke="#5c1009" stroke-width="3"/>
+<ellipse cx="150" cy="40" rx="86" ry="28" fill="url(#top)" stroke="url(#gold)" stroke-width="4"/>
+<ellipse cx="150" cy="40" rx="74" ry="21" fill="none" stroke="#d56c42" stroke-dasharray="4 3"/>
+<g transform="translate(150 184)" fill="#ffdb91">
+<path d="M-79 0l14-3 3-9 3 9 14 3-14 3-3 9-3-9ZM79 0 65-3 62-12 59-3 45 0 59 3 62 12 65 3Z"/>
+<g transform="rotate(-16)"><rect x="-32" y="-32" width="64" height="64" rx="14" fill="none" stroke="#ffda8c" stroke-width="5"/>
+<circle r="6"/><circle cx="-15" cy="-15" r="6"/><circle cx="15" cy="15" r="6"/><circle cx="15" cy="-15" r="6"/><circle cx="-15" cy="15" r="6"/></g></g>
+<path d="M21 263C20 333 280 333 279 263Q294 328 150 330T21 263" fill="url(#leather)" stroke="#440907" stroke-width="3"/>
+<path d="M19 275C22 340 278 340 281 275" fill="none" stroke="url(#gold)" stroke-width="5"/>
+</svg>
